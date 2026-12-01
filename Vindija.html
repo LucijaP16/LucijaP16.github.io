@@ -9,9 +9,36 @@
     <meta id="og_url" property="og:url" content="https://www.vindija.hr/">
     <meta id="og_url" property="og:url" content="https://www.vindija.en/">
     <meta id="og_url" property="og:url" content="https://www.vindija.de/">
-
 </head>
 <body>
-    
+    <header class="main-header">
+        <button class="menu" aria-label="Otvori izbornik">☰</button>
+        <a class="logo" href="#pocetna" data-page="home"><img src="vindija_logo.jpg"></a>
+        <nav class="main-nav">
+            <a href="#pocetna" data-page="home" class="active">Početna</a>
+            <a href="#mlijeko" data-page="milk">Mlijeko i mliječni proizvodi</a>
+            <a href="#fino" data-page="fino">Fino mi je</a>
+        </nav>
+        <button class="search" id="openSearch" type="button" aria-label="Otvori pretraživanje" aria-haspopup="dialog" aria-controls="searchPanel">⌕</button>
+    </header>
+
+    <section class="search-panel" id="searchPanel" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+        <div class="search-box">
+        <div class="search-heading">
+            <h2 id="searchTitle">Pretraživanje</h2>
+            <button type="button" class="search-close" id="closeSearch" aria-label="Zatvori pretraživanje">×</button>
+        </div>
+        <label class="sr-only" for="siteSearchInput">Upišite pojam za pretraživanje</label>
+        <input id="siteSearchInput" type="search" placeholder="Što tražite?" autocomplete="off">
+        <p class="search-hint">Pretražite sadržaj ovih stranica: Početna, Mlijeko i mliječni proizvodi i Fino mi je.</p>
+        <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+    </section>
+    <main>
+        <div id="homePage">
+        <section class="hero" aria-label="Super Kefir video">
+        <iframe src="https://www.youtube-nocookie.com/embed/09DMbDcs_Y8?rel=0&controls=1&playsinline=1" title="Super Kefir – osjećaj se super" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </main>
+    </section>
 </body>
 </html>
