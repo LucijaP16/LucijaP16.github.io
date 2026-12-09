@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vindija</title>
+    <link rel="stylesheet" href="Vindija.css">
+    <link rel="stylesheet" href="Vindija.js">
+
+</head>
+
+<body>
+    <header class="main-header">
+        <button class="menu" aria-label="Otvori izbornik">☰</button>
+        <a class="logo" href="#pocetna" data-page="home"><img src="vindija-logo-transparent.png"></a>
+        <nav class="main-nav">
+            <a href="#pocetna" data-page="home" class="active">Početna</a>
+            <a href="#mlijeko" data-page="milk">Mlijeko i mliječni proizvodi</a>
+            <a href="#fino" data-page="fino">Fino mi je</a>
+        </nav>
+        <button class="search" id="openSearch" type="button" aria-label="Otvori pretraživanje" aria-haspopup="dialog"
+            aria-controls="searchPanel">⌕</button>
+    </header>
+
+    <section class="search-panel" id="searchPanel" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+        <div class="search-box">
+            <div class="search-heading">
+                <h2 id="searchTitle">Pretraživanje</h2>
+                <button type="button" class="search-close" id="closeSearch"
+                    aria-label="Zatvori pretraživanje">×</button>
+            </div>
+            <label class="sr-only" for="siteSearchInput">Upišite pojam za pretraživanje</label>
+            <input id="siteSearchInput" type="search" placeholder="Što tražite?" autocomplete="off">
+            <p class="search-hint">Pretražite sadržaj ovih stranica: Početna, Mlijeko i mliječni proizvodi i Fino mi je.
+            </p>
+            <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+    </section>
+    <main>
+        <div id="homePage">
+            <section class="hero" aria-label="Super Kefir video">
+                <iframe src="https://www.youtube-nocookie.com/embed/09DMbDcs_Y8?rel=0&controls=1&playsinline=1"
+                    title="Super Kefir – osjećaj se super" loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div class="news-ticker">
+                    <a href="#pocetna" class="ticker-active">Super Kefir - osjećaj se super</a>
+                    <a href="#mlijeko" data-page="milk">Daruj sir sa svojim potpisom!</a>
+                    <a href="#mlijeko" data-page="milk">Cekin. Panirano je planirano</a>
+                    <a href="#mlijeko" data-page="milk">DAR - jutro u prirodi</a>
+                    <a href="#mlijeko" data-page="milk">ISO Sport - nova generacija sporta</a>
+                </div>
+            </section>
+            <section class="home-intro">
+                <span class="round-mark" aria-hiden="true">✦</span>
+                <p>Vođeni tradicijom, stvaramo kvalitetne proizvode i njegujemo povjerenje koje traje generacijama.</p>
+            </section>
+            <section class="home-card" aria-label="O nama">
+                <div class="home-overlay">
+                    <span class="eyebrow"><img src="vindija-logo-transparent.png"></span>
+                    <p>Lider domaće prehrambene industrije koji više od 65 godina na vaš stol donosi samo najbolje
+                        domaće proizvode beskompromisne kvalitete i apsolutno kontroliranog podrijetla s hrvatskih
+                        farmi.</p>
+                    <img src="mlijeko-br1.png" alt="Mlijeko broj 1">
+                    <img src="piletina-br1-new.png" alt="Piletina broj 1">
+                    <img src="puretina-br1-new.png" alt="Puretina broj 1">
+                </div>
+            </section>
+            <section class="home-intro">
+                <span class="round-mark" aria-hidden="true">✦</span>
+                <p>Vindijini proizvodi, ovjenčani vrojnim nagradama i priznanjima, okupljeni su pod jednim jamstvom
+                    kvalitete i izvornosti.</p>
+            </section>
+            <section class="home-milk-card" aria-label="Mlijeko">
+                <div class="home-milk-overlay">
+                    <span class="eyebrow">'Z BREGOV</span>
+                    <h2>Mlijeko</h2>
+                    <p>Po mlijeku se dan poznaje! Naše je najkvalietniije u Hrvatskoj i izvorno - domaće.</p>
+                    <a class="pill-link" href="mlijeko" data-page="mlik">Pogledajte proizvode <b>➜</b></a>
+                </div>
+            </section>
+            <section class="home-feature-row">
+                <div class="home-feature-copy">
+                    <div class="large-brand-mark">Vindija</div>
+                    <h2>Vindija proizvodi</h2>
+                    <p>U našem asortimanu s više od 1400 ukusnih mliječnih, mesnih i voćnih proizvoda pronađite
+                        inspiraciju za svaki obrok u kojem će uživati sve generacije!</p>
+                    <a class="text-arrow" href="#mlijeko" data-page="milk">Pogledajte proizvode <span>➜</span></a>
+                </div>
+                <div class="home-feature-photo" role="img" aria-label="Vindija proizvodi"></div>
+            </section>
+            <section class="protein-band" aria-label="Protein">
+                <div>
+                    <span class="eyebrow">MLIJEKO I MLIJEČNI PROIZVODI</span>
+                    <h2>Protein</h2>
+                    <p>Svakodnevni život traži mnogo snage! Proteini 'z bregov pomažu vam da budete aktivniji - jači,
+                        brži i izdržljiviji! Zadovoljite preporučenu dnevnu dozu proteina i budite spremni za sve
+                        aktivnosti!</p>
+                    <a class="pill-link" href="mlijeko" data-page="milk">Pogledajte proizvode <b>➜</b></a>
+                </div>
+            </section>
+            <selection class="dar-brand" aria-label="DAR biljna baza">
+                <div class="dar-copy">
+                    <span class="eyebrow">BILJNA BAZA</span>
+                    <div class="dar-logo">Dar</div>
+                    <p>Jedinstveni dar iz prirode naši su 100% biljni proizvodi od badema ili zobi. Pogodni su za
+                        vegane, dijabetičare i ljubitelje zdrave prehrane - za val energije svaki dan!</p>
+                    <a class="pill-link" href="#mlijeko" data-page="milk">Pogledajte proizvode <b>➜</b></a>
+                </div>
+                <div class="dar-photo">
+                    <img src="dar.jfif" alt="DAR biljni napitci">
+                </div>
+            </selection>
+            <section class="stories">
+                <article class="story">
+                    <img src="odrzivost.jpg" alt="Održivost i društvena odgovornost">
+                    <div class="story-text">
+                        <h3><span>Održivost i društvena odgovornost</span> u srcu kompanije</h3>
+                        <p>Vjerujemo kako suvremeno poslovanje treba ići ukorak s održivom brigom za zelenu budućnost -
+                            dugujemo je generacijama koje dolaze.</p>
+                        <a class="text-arrow" href="#onama" data-page="about">Saznajte više <span>➜</span></a>
+                    </div>
+                </article>
+                <article class="story">
+                    <div class="story-text">
+                        <h3><span>Od polja do stola,</span> upoznajte procese koji garantiraju kvalitetu Vindijinih
+                            proizvoda</h3>
+                        <p> Više od 60 godina na Vaš stol donosimo samo najbolje domaće proizvode bezkompromisne
+                            kvalitete i kontrolnog podrijetla.</p>
+                        <a class="text-arrow" href="#onama" data-page="about">Saznajte više <span>➜</span></a>
+                    </div>
+                    <img src="od_polja_do_stola.jpg" alt="Od polja do stola">
+                </article>
+            </section>
+        </div>
+    </main>
+    <main>
+        <section id="milkPage" class="subpage">
+            <section class="milk-sub-hero" aria-label="Mlijeko i mliječni proizvodi">
+                <div class="milk-sub-hero-title">
+                    <h1> Mlijeko i mliječni proizvodi</h1>
+                </div>
+            </section>
+            <div class="milk-sub-content">
+                <div class="milk-intro-row">
+                    <div>
+                        <h2> Mlijeko</h2>
+                        <p>S mlijekom je započeo naš put prema vodećoj poziciji prehrambene idustrije. Na mlijeku smo
+                            izbrusili sve vrijednosti kojima se i danas ponosimo - tradiciju, kvalitetu i gastronomsku
+                            izvrsnost. Mlijeko 'z bregov ostaje naš simbol, a na vama je da odaberete ono koje vam
+                            najviše odgovara.</p>
+                    </div>
+                    <div class="zbregov-badge">
+                        <span>'z bregov</span>
+                    </div>
+                </div>
+                <article class="milk-story card-svjeze">
+                    <div class="milk-story-image img-svjeze" role="img" aria-label="Svježe mlijeko"></div>
+                    <div class="milk-story-copy">
+                        <h2>Svježe mlijeko</h2>
+                        <p>Zajedno s našim vrijiednim kooperantima svakodnevno na vaše stolove donosimo najsvježije
+                            kravlje mlijeko koje kao dokaz domaćeg podrijetla ponosno mosi oznaku „Mlijeko hrvatskih
+                            farmi“. Besprijekoran izvorni okus, bogatstvo kalcija i vitamina te neupitni zdravstveni
+                            benefiti razlozi su zbog kojih naše 'z bregov mlijeko kontinuirano drži status mlijeka vroj
+                            1 u Hrvatskoj.</p>
+                        <p class="offer"><strong>Proizvodi u ponudi:</strong> 'z bregov svježe mlijeko 3,2% m.m. 1 L
+                            T-REX, 1 L i 1,75 L PET, 'z bregov svježe mlijeko 1,5% m.m. 1 L PET, 'z bregov svježe
+                            mlijeko ESL 3,2% m.m. 1 L PET, 'z bregov svježe mlijeko ESL 1,5% m.m. 1 L PET</p>
+                    </div>
+                </article>
+                <article class="milk-story card-funkcionalno">
+                    <div class="milk-story-copy">
+                        <h2>Funkcionalno mlijeko</h2>
+                        <p class="lead">Mlijeko s vitaminom D, prirodni saveznik za imunitet!</p>
+                        <p>Vitamin D pridonosi normalnoj funkciji imunosnog sustava, a samo tri čaše tog mlijeka pružit
+                            će vam 90 % preporučene dnevne potrebe za vitaminom D. Osim vitaminom D3, obogaćeno je
+                            vitaminima A i E.</p>
+                        <p class="offer"><strong>Proizvodi u ponudi:</strong> 'z bregov trajno mlijeko + vitamin D 2,8%
+                            m.m. 1 L</p>
+                    </div>
+                    <div class="milk-story-image img-funkcionalno" role="img" aria-label="Funkcionalno mlijeko"></div>
+                </article>
+                <article class="milk-story card-okus">
+                    <div class="milk-story-image img-okus" role="img" aria-label="Mlijeko s okusima"></div>
+                    <div class="milk-story-copy">
+                        <h2>Mlijeko s okusima</h2>
+                        <p class="lead">Bezvremenski tekući čokoladni klasik.</p>
+                        <p>Kao Rembrand, Picasso ili Michelangelo, 'z bregov čokoladno mlijeko klasično je remek-djelo
+                            koje nikad neće zastarjeti. A kako bi se stvorio takav klasik, potrebna su dva vrhunska
+                            sastojka – najkvalitetnije mlijeko i najfinija čokolada. A mi smo se za to pobrinuli kako bi
+                            sladokusci svih uzrasta mogli uživati. Osim toga, taj divni napitak u potpunosti se
+                            prilagodava vašim potrebama pa ga možete pronaći u različitim volumenima i pakiranjima.</p>
+                        <p class="offer"><strong>Proizvodi u ponudi:</strong> 'z bregov čokoladno mlijeko 0,2, 0,5 i 1 L
+                        </p>
+                    </div>
+                </article>
+                <article class="milk-story card-trajno">
+                    <div class="milk-story-image img-trajno" role="img" aria-label="Trajno mlijeko"></div>
+                    <div class="milk-story-copy">
+                        <h2>Trajno mlijeko</h2>
+                        <p>Trajno mlijeko vrhunske kvalitete za vas donosimo ravno sa zelenih pašnjaka naše zemlje.
+                            Praktična pakiranja tog proizvoda prepoznatljivog okusa i dokazane kvalitete, osigurat će da
+                            u trajnom mlijeku 'z bregov uživate u svakoj prilici, u različitim masnoćama i volumenima
+                            koji se u potpunosti prilagođavaju vašim potrebama.</p>
+                        <p class="offer"><strong>Proizvodi u ponudi:</strong> 'z bregov trajno mlijeko 2,8% m.m. 0,2,
+                            0,5, 1 i 2 L, 'z bregov trajno mlijeko 1% m.m. 1 L, 'z bregov trajno mlijeko 0,9% m.m. 1 i 2
+                            L, 'z bregov trajno mlijeko 3,5% m.m. 1 L, 'z bregov mlijeko za kavu 3,8% m.m. 1 L</p>
+                    </div>
+                </article>
+                <article class="milk-story card-kozje">
+                    <div class="milk-story-image img-kozje" role="img" aria-label="Kozje mlijeko"></div>
+                    <div class="milk-story-copy">
+                        <h2>Kozje mlijeko</h2>
+                        <p class="lead">Kozje mlijeko, popij m-e-e-e za zdravlje!</p>
+                        <p>Masne kiseline i manja količina kolesterola čine kozje mlijeko brže i lakše probavljivim, a
+                            slobodne aminokiseline pomažu u borbi protiv alergija. Sadržava kalcij, fosfor, magnezij,
+                            vitamin A i puno bjelančevina pa je idealan partner ako želite učvrstiti strukturu kostiju,
+                            raditi na mišićima ili ste alergični na kravlje mlijeko.</p>
+                        <p class="offer"><strong>Proizvodi u ponudi:</strong> 'z bregov kozje mlijeko 2,8% m.m. 0,25,
+                            0,5 i 1 L</p>
+                    </div>
+                </article>
+                <article class="milk-story card-shake">
+                    <div class="milk-story-image img-shake" role="img" aria-label="Shake"></div>
+                    <div class="milk-story-copy">
+                        <h2>Shake</h2>
+                        <p class="lead">Pjenasti užitak za sve generacije!</p>
+                        <p>Omiljena pjenušava mliječna poslastica već godinama oduševljava sve generacije – od najmlađih
+                            do svih koji se vole prepustiti bezbrižnom uživanju u poznatom, neodoljivom okusu. Za
+                            savršen doživljaj dovoljno je samo dobro rashladiti, protresti 20 sekundi i... shake je
+                            spreman za uživanje! Birajte između dva klasična okusa – čokolade i vanilije – koji nikad ne
+                            izlaze iz mode i uvijek vraćaju osmijeh na lice. Novo pakiranje s čepom donosi lakše
+                            otvaranje, praktično ispijanje u pokretu i dugotrajniju svježinu – savršeno za školu,
+                            šetnju, izlete ili svaki mali trenutak zadovoljstva. Protresi za užitak!</p>
+                        <p class="offer"><strong>Proizvodi u ponudi:</strong> 'z bregov Shake vanilija 0,235 L, 'z
+                            bregov Shake čokolada 0,235 L</p>
+                    </div>
+                </article>
+                <article class="milk-story card-protein">
+                    <div class="milk-story-image img-protein" role="img" aria-label="Protein proizvodi"></div>
+                    <div class="milk-story-copy">
+                        <h2>Protein</h2>
+                        <p class="lead">Svakodnevni život traži mnogo snage!</p>
+                        <p>Proteini 'z bregov pomažu vam da budete aktivniji – jači, brži i izdržljiviji! Zadovoljite
+                            preporučenu dnevnu dozu proteina i budite spremni za sve aktivnosti s visokokvalitetnim
+                            proteinskim napitcima iz bogate Vindijine ponude.</p>
+                        <p class="offer"><strong>Proizvodi u ponudi:</strong> 'z bregov Protein napitak Vanilija 50g
+                            (0,5 L), Protein napitak Pistacija 50g (0,5 L), Protein napitak Jagoda 50g (0,5 L), Protein
+                            čokolada i banana.</p>
+                    </div>
+                </article>
+
+                <article class="milk-story card-dar">
+                    <div class="milk-story-copy">
+                        <h2>DAR – Biljna baza</h2>
+                        <p class="lead">Jedinstveni dar iz prirode!</p>
+                        <p>Naši su 100% biljni proizvodi od badema ili zobi pogodni za vegane, dijabetičare i ljubitelje
+                            zdrave prehrane – za val energije svaki dan u svakom trenutku!</p>
+                        <p class="offer"><strong>Proizvodi u ponudi:</strong> DAR Badem neprženi, DAR Badem blago
+                            prženi, DAR Zob Barista, DAR Zob čokolada, DAR Zob natur i V-gurt deserti.</p>
+                    </div>
+                    <div class="milk-story-image img-dar" role="img" aria-label="DAR biljni proizvodi"></div>
+                </article>
+            </div>
+        </section>
+        </div>
+        </section>
+
+        <section id="finoPage" class="subpage">
+            <section class="fino-hero">
+                <div class="fino-hero-panel">
+                    <span class="fino-wordmark">Fino mi je</span>
+                    <h1>Slatki desertni klasik za sve generacije</h1>
+                    <p>Otkrijte kremaste mliječne deserte vrhunske kvalitete za trenutke čistog užitka.</p>
+                </div>
+            </section>
+            <section class="fino-feature">
+                <div class="fino-feature-copy">
+                    <div class="fino-badge-gold">Fino mi je</div>
+                    <p>Ovaj desertni bezvremenski klasik dobro poznaje svaki slatkoljubac s naših prostora. Puding uz
+                        koji su generacije odrasle i uz koji i dalje odrastaju. I dalje u njemu uživaju. Evergreen koji
+                        je svojom punoćom okusa u stanju iznova iznenaditi vaše nepce. Uzmemo li tu u obzir da Vindijini
+                        pudinzi već 30 godina uživaju status „šampiona kvalitete“, uz višestruko zlato na DLG
+                        ocjenjivanju prehrambenih proizvoda u Njemačkoj, jasno je zašto su baš oni deserti koji morate
+                        probati.</p>
+                    <span class="vindija-quality-seal">KVALITETA VINDIJA • DLG ZLATO</span>
+                </div>
+                <div class="fino-feature-img" role="img" aria-label="Fino mi je pudinzi"></div>
+            </section>
+            <div class="sub-content">
+                <div class="sub-grid">
+                    <article class="sub-card">
+                        <img src="puding-coko.jfif" alt="Puding čokolada">
+                        <div>
+                            <h3>Fino mi je Čokolada</h3>
+                            <p>Puna, kremasta čokoladna tekstura koja osvaja na prvu žličicu.</p>
+                        </div>
+                    </article>
+                    <article class="sub-card">
+                        <img src="puding-vanil.jfif" alt="Puding vanilija">
+                        <div>
+                            <h3>Fino mi je Vanilija</h3>
+                            <p>Nježna aroma vanilije pripremljena od najkvalitetnijeg domaćeg mlijeka.</p>
+                        </div>
+                    </article>
+                    <article class="sub-card">
+                        <img src="puding-ljes.jfif" alt="Puding lješnjak">
+                        <div>
+                            <h3>Fino mi je Lješnjak</h3>
+                            <p>Bogat okus prženih lješnjaka za prave ljubitelje slatkih klasika.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="aboutPage" class="subpage">
+            <section class="about-hero">
+                <div class="about-hero-box">
+                    <h1>O nama</h1>
+                    <p>Lider domaće prehrambene industrije koji više od 65 godina na vaš stol donosi samo najbolje
+                        domaće proizvode beskompromisne kvalitete i apsolutno kontroliranog podrijetla s hrvatskih
+                        farmi.</p>
+                </div>
+            </section>
+
+            <div class="sub-content">
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <strong>1959.</strong>
+                        <span>Godina osnutka i tradicije</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>1400+</strong>
+                        <span>Vrhunskih prehrambenih proizvoda</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>100%</strong>
+                        <span>Kontrolirano domaće podrijetlo</span>
+                    </div>
+                </div>
+                <article class="story" style="background:#f5f9f6; border-radius:8px; overflow:hidden;">
+                    <img src="1667570831vnd_onama_grupavindija_big.jpg" alt="Hrvatske farme">
+                    <div class="story-text">
+                        <h3><span>Tradicija, kvaliteta</span> i povjerenje generacija</h3>
+                        <p>Od male gradske mljekare u Varaždinu do vodeće prehrambene industrije u regiji, Vindija svoj
+                            uspjeh temelji na suradnji s domaćim kooperantima, stalnim ulaganjima u moderne tehnologije
+                            i brizi za održivi razvoj.</p>
+                        <p>Svaki proizvod s oznakom Kvaliteta Vindija prolazi stroge kontrole od polja do stola kako bi
+                            na vaš obiteljski stol stiglo samo najbolje.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-col">
+                <a class="logo" href="#pocetna" data-page="home">
+                    <img src="vindija-logo-transparent.png" alt="Vindija – od 1959.">
+                </a>
+            </div>
+            <div class="footer-col">
+                <b>NAVIGACIJA</b>
+                <a href="#pocetna" data-page="home">Početna</a>
+                <a href="#mlijeko" data-page="milk">Mliječni proizvodi</a>
+                <a href="#fino" data-page="fino">Fino mi je</a>
+                <a href="#onama" data-page="about">O nama</a>
+            </div>
+            <div class="footer-col">
+                <b>KVALITETA VINDIJA</b>
+                <a href="#mlijeko" data-page="milk">'z bregov mlijeko</a>
+                <a href="#fino" data-page="fino">Fino mi je deserti</a>
+                <a href="#onama" data-page="about">Od polja do stola</a>
+            </div>
+        </div>
+        <div class="copyright">Vindija d.o.o. 2026.</div>
+    </footer>
+</body>
+
+</html>
